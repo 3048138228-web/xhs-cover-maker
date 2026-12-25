@@ -1,0 +1,59 @@
+{
+  "covers": [
+    {
+      "template": "stage",
+      "output": "海晏河清.png",
+      "hero_line1": "海晏河清",
+      "hero_line2": "一场把我看哭的舞剧",
+      "photos": [
+        {
+          "path": "./photos/stage.jpg",
+          "enhance": true,
+          "object_position": "50% 50%"
+        }
+      ],
+      "note_title": "北师珠｜《海晏河清》谢幕这一刻"
+    },
+    {
+      "template": "outing",
+      "output": "珠海看海龟.png",
+      "hero_line1": "免费看海龟",
+      "hero_line2": "在珠海",
+      "photos": [
+        {
+          "path": "./photos/turtle.jpg",
+          "enhance": true,
+          "object_position": "50% 50%",
+          "crop": [
+            0.098,
+            0.025,
+            0.9,
+            0.827
+          ]
+        }
+      ],
+      "note_title": "珠海白海豚科普馆里，遇见了海龟",
+      "highlight": "免费",
+      "arrow": true
+    },
+    {
+      "template": "sport",
+      "output": "莲花杯赛车.png",
+      "hero_line1": "雨中看赛车",
+      "hero_line2": "珠海 · 莲花杯",
+      "photos": [
+        {
+          "path": "./photos/pit.jpg",
+          "enhance": true,
+          "object_position": "50% 50%"
+        },
+        {
+          "path": "./photos/track.jpg",
+          "enhance": true,
+          "object_position": "50% 50%"
+        }
+      ],
+      "note_title": "莲花杯珠海收官战｜从维修区到赛道"
+    }
+  ]
+}

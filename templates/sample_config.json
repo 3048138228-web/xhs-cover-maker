@@ -1,0 +1,47 @@
+{
+  "feed_author": "珠海玩家日记",
+  "feed_tab": "珠海",
+  "covers": [
+    {
+      "output": "snapshot.png",
+      "template": "snapshot",
+      "label": "原生",
+      "note_title": "珠海莲花杯｜雨中的维修区",
+      "hero_line1": "",
+      "photos": [
+        {
+          "path": "./photos/rain_pit.jpg"
+        }
+      ]
+    },
+    {
+      "output": "diary.png",
+      "template": "diary",
+      "label": "现场日记",
+      "note_title": "珠海国际赛车场｜莲花杯现场实拍",
+      "hero_line1": "雨里的赛车",
+      "photos": [
+        {
+          "path": "./photos/track.jpg"
+        }
+      ]
+    },
+    {
+      "output": "guide.png",
+      "template": "guide",
+      "label": "双图",
+      "note_title": "莲花杯现场｜从展区到维修区",
+      "hero_line1": "珠海看赛车",
+      "photos": [
+        {
+          "path": "./photos/rain_pit.jpg"
+        },
+        {
+          "path": "./photos/red_expo.jpg"
+        }
+      ],
+      "anchor": "top-left",
+      "ink": "dark"
+    }
+  ]
+}
